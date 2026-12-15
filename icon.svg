@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120">
+  <g stroke="#f4efe3" stroke-width="2" stroke-linejoin="round">
+    <polygon points="0,0 0,-50 43.3,-25" fill="#2f6b3a"/>
+    <polygon points="0,0 43.3,-25 43.3,25" fill="#2f6b3a"/>
+    <polygon points="0,0 43.3,25 0,50" fill="#e9c46a"/>
+    <polygon points="0,0 0,50 -43.3,25" fill="#a7c77a"/>
+    <polygon points="0,0 -43.3,25 -43.3,-25" fill="#c0563f"/>
+    <polygon points="0,0 -43.3,-25 0,-50" fill="#a7c77a"/>
+  </g>
+  <path d="M -21.65 37.5 L 0 0" fill="none" stroke="#3a86c8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="0" cy="0" r="15" fill="#fffaf0" stroke="#2f6b3a" stroke-width="3"/>
+  <text x="0" y="6" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" fill="#2f6b3a">5</text>
+</svg>
